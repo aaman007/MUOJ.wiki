@@ -48,5 +48,5 @@ In linux you can either install it directly or run it through docker. \
 or \
 `docker run -d -p 6379:6379 redis` \
 Once that is done `redis-cli` command should take you to it's shell \
-Now to run the celery work use the following command \
+Now to run the celery worker use the following command \
 `celery -A muoj worker --loglevel=INFO`
