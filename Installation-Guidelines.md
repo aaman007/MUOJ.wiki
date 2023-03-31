@@ -43,9 +43,9 @@ or
 This is required for problem submission and rating changes for now. Everything else should work without this step.
 
 To run celery worker you need redis server up and running in your computer.
-In linux you can either install it directly or run it through docker.
+In linux you can either install it directly or run it through docker. \
 `sudo apt install redis` \
-or
+or \
 `docker run -d -p 6379:6379 redis` \
 Once that is done `redis-cli` command should take you to it's shell \
 Now to run the celery work use the following command \
