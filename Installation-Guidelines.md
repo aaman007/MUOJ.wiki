@@ -37,7 +37,7 @@ Run the following command to migrate changes to the db
 or    
 ``` python manage.py runserver 0:PORT ``` [This requires the BASE_URL in the frontend to be changed]
 
-### 7. Run celery worker [Opttional]
+### 7. Run celery worker [Optional]
 This is required for problem submission and rating changes for now. Everything else should work without this step.
 
 To run celery worker you need redis server up and running in your computer.
@@ -51,5 +51,5 @@ Now to run the celery worker use the following command \
 
 ### 8. Create a superuser [Optional]
 #TODO: Automate default image creation
-Create a media folder using `mkdir media`. Add a default.jpg file in the folder for the newly created accounts. \
+Create a media folder using `mkdir media`. Add a `default.jpg` file in the folder for the newly created accounts. \
 Use the following command to create a super user `python manage.py createsuperuser`
