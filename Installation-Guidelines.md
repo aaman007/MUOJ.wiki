@@ -39,7 +39,9 @@ Run the following command to migrate changes to the db
 or    
 ``` python manage.py runserver 0:PORT ``` [This requires the BASE_URL in the frontend to be changed]
 
-### 7. Run celery worker
+### 7. Run celery worker [Opttional]
+This is required for problem submission and rating changes for now. Everything else should work without this step.
+
 To run celery worker you need redis server up and running in your computer.
 In linux you can either install it directly or run it through docker.
 `sudo apt install redis` \
