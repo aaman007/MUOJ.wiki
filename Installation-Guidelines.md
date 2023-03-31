@@ -28,8 +28,6 @@ run the following command:
 
 
 ### 5. Database Migration
-#TODO: automate logs folder creation step \
-Run the following command to create logs folder `mkdir logs` \
 Run the following command to migrate changes to the db           
 ``` python manage.py migrate ```
 
@@ -50,3 +48,8 @@ or \
 Once that is done `redis-cli` command should take you to it's shell \
 Now to run the celery worker use the following command \
 `celery -A muoj worker --loglevel=INFO`
+
+### 8. Create a superuser [Optional]
+#TODO: Automate default image creation
+Create a media folder using `mkdir media`. Add a default.jpg file in the folder for the newly created accounts. \
+Use the following command to create a super user `python manage.py createsuperuser`
