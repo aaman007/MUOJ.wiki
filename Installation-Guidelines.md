@@ -28,6 +28,8 @@ run the following command:
 
 
 ### 5. Database Migration
+#TODO: automate logs folder creation step
+Run the following command to create logs folder `mkdir logs` \
 Run the following command to migrate changes to the db           
 ``` python manage.py migrate ```
 
