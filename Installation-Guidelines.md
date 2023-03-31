@@ -50,6 +50,6 @@ Now to run the celery worker use the following command \
 `celery -A muoj worker --loglevel=INFO`
 
 ### 8. Create a superuser [Optional]
-#TODO: Automate default image creation
+#TODO: Automate default image creation \
 Create a media folder using `mkdir media`. Add a `default.jpg` file in the folder for the newly created accounts. \
 Use the following command to create a super user `python manage.py createsuperuser`
