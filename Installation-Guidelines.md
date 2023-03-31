@@ -38,3 +38,13 @@ Run the following command to migrate changes to the db
 ``` python manage.py runserver ```         
 or    
 ``` python manage.py runserver 0:PORT ``` [This requires the BASE_URL in the frontend to be changed]
+
+### 7. Run celery worker
+To run celery worker you need redis server up and running in your computer.
+In linux you can either install it directly or run it through docker.
+`sudo apt install redis` \
+or
+`docker run -d -p 6379:6379 redis` \
+Once that is done `redis-cli` command should take you to it's shell \
+Now to run the celery work use the following command \
+`celery -A muoj worker --loglevel=INFO`
